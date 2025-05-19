@@ -6,13 +6,12 @@ These are the steps required to start sharing your computer print services. If y
 
 Contact your administrator or the application support staff. They will provide you an address to connect to the server, with a format similar to this: 
 
-_
-    
-    http://yourhost[:port]/wubiq-server
+```url
+http://yourhost[:port]/wubiq-server
+```
+Suppose that your server is located in http://localhost and port 8080 then your browser address bar might look like the following:
 
-_
-
-Suppose that your server is located in http://localhost and port 8080 then your browser address bar might look like this: [[img src=wubiq-server-01.png]] 
+<img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-wiki-assets/wubiq-server-01.png" />
 
 ## Using the installer
 
