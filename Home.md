@@ -1,6 +1,6 @@
-[[img src=MediaWikiSidebarLogo.png]] Welcome to Wubiq's documentation. 
+<img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-server/wubiq-logo-75.png"/>
 
-[TOC]
+# Welcome to Wubiq's documentation. 
 
 ## What is Wubiq?
 
