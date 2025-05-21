@@ -7,9 +7,9 @@ These are the steps required to start sharing your computer print services. If y
 Contact your administrator or the application support staff. They will provide you an address to connect to the server, with a format similar to this: 
 
 ```url
-http://yourhost[:port]/wubiq-server
+https://yourhost[:port]/wubiq-server
 ```
-Suppose that your server is located in http://localhost and port 8080 then your browser address bar might look like the following:
+Suppose that your server is located in https://localhost and port 8080 then your browser address bar might look like the following:
 
 <img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-wiki-assets/wubiq-server-01.png" />
 
@@ -45,7 +45,7 @@ Kill previous instance of the same client and do not start the client.
 ***New since version 1.8*** Comma separated list of possible connections. Enables multiple connection address to the same wubiq server. Ideal for mobile devices which can take advantage of local connection or use remote connection when not within a local network reach.
 
 **h, host**
-(**DEPRECATED** use c option instead) Location of the host, it must contain the protocol (e.g. http://). 
+(**DEPRECATED** use c option instead) Location of the host, it must contain the protocol (e.g. https://). 
 
 **l, logLevel**
 ***New since version 2.0*** The level of verbosity for log output.
@@ -79,11 +79,11 @@ Wait time between processing set of print jobs.
 
 All the options you need can also be defined in a wubiq-client.properties. This file **must** reside in the same folder as the wubiq-client.jar. 
 
-Example: java -jar wubiq-client.jar -c=http://200.43.14.5:80 -u=12345 
+Example: java -jar wubiq-client.jar -c=https://200.43.14.5:80 -u=12345 
 
 **or a wubiq-client.properties containing**
 
-connections=http://200.43.14.5
+connections=https://200.43.14.5
 uuid=12345 
 
 and simply run with java -jar wubiq-client.jar 
