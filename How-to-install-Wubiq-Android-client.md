@@ -7,12 +7,22 @@ Contact your administrator or the application support staff. They will provide y
 ```url
 http://yourhost[:port]/wubiq-server
 ```
+## On Google Play
 
-Suppose that your server is located in http://localhost and listening through port 8080 then your browser address bar might look like this: 
+[<img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-assets/main/wubiq-logo-android.png" height="48"/>](https://play.google.com/store/apps/details?id=net.sf.wubiq.android) can be found in the google play store in your device. Click on the icon to install it.
+
+## Advanced: Manual installation using developer's provided apk
+
+Sometimes there is a new version of Wubiq Android that isn't available in the Google Play store, and is available through the wubiq server.
+
+Let's suppose that the wubiq-server is listening at http://localhost:8080 then your browser address bar might look like this: 
 
 <img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-assets/wiki/wubiq_server_02.png" />
 
-Click on the "Install Wubiq on Android device". Once your application is running, you need to: 
+Click on the "Install Wubiq on Android device" download the apk and install it on your device. This is an advanced installation that requires [developer mode](https://docs.pandasuite.com/essentials/mobile-publishing/android/install-app-from-unknown-sources-on-android-device/).
+
+
+Once your application is running, you need to: 
 
   * Identify each paired printer that you wish to share. Indicate printing horizontal size for each one of them. Most of them might run with the generic driver. 
   * Set the host, port and unique id (UUID). Contact your administrator or the application support staff for these settings. 
