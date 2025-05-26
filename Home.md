@@ -23,7 +23,7 @@ Once you have notice that you are connected to an Wubiq enabled application, you
 To do that a client program must be running in the computer that handles the printer. Follow these instructions for installing the client on your computer, or if you are using an Android device that handles a wireless or usb printer. 
 
   * [Running Wubiq on client's computers](https://github.com/FedericoAlcantara/wubiq/wiki/Running-Wubiq-on-Clients)
-  * [How to install Wubiq Android client](https://sourceforge.net/p/wubiq/wiki/Installation%3AWubiq_on_Android_devices/)
+  * [How to install Wubiq Android client](https://github.com/FedericoAlcantara/wubiq/wiki/Installing-Wubiq-on-Clients)
 
 ## Administrative Mode
 
