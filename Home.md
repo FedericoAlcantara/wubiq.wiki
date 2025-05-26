@@ -1,4 +1,4 @@
-<img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-wiki-assets/wubiq-small-logo.png"/>
+<img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-assets/main/wubiq-logo-256.png" height="75"/>
 
 # Welcome to Wubiq's documentation. 
 
