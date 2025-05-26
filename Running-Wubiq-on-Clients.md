@@ -11,7 +11,7 @@ https://yourhost[:port]/wubiq-server
 ```
 Suppose that your server is located in https://localhost and port 8080 then your browser address bar might look like the following:
 
-<img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-wiki-assets/wubiq-server-01.png" />
+<img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-assets/wiki/wubiq-server-01.png" />
 
 ## Using the installer
 
