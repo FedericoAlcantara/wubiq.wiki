@@ -37,7 +37,7 @@ Learn how to take advantage of Wubiq's API and use it in your web application.
   * [Making Your Application Wubiq Aware](https://github.com/FedericoAlcantara/wubiq/wiki/Make-your-app-Wubiq-Aware)
   * [How to use Wubiq with JasperReports](https://github.com/FedericoAlcantara/wubiq/wiki/How-to-use-Wubiq-with-JasperReports)
   * [Reporting to Dot Matrix / ESCP/2 Printers](https://github.com/FedericoAlcantara/wubiq/wiki/Reporting-to-dot-matrix-ESC-P)
-  * [Known Issues](https://sourceforge.net/p/wubiq/wiki/Developers%3AKnown_Issues/)
+  * [Known Issues](https://github.com/FedericoAlcantara/wubiq/wiki/Known-issues)
 
 ## Privacy Policy
 
