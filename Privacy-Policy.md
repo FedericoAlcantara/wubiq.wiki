@@ -10,7 +10,7 @@ This privacy policy informs users about our policies regarding the collection, u
 
 By using our Service, you agree to the collection and use of information in accordance with this policy. The Personal Information collected is used for providing and improving the Service. We will not use or share your information with anyone except as described in this Privacy Policy.
 
-Terms used in this Privacy Policy have the same meanings as in our [Terms and Conditions](https://sourceforge.net/p/wubiq/wiki/Terms%20and%20Conditions/), unless otherwise defined here.
+Terms used in this Privacy Policy have the same meanings as in our [Terms and Conditions](https://github.com/FedericoAlcantara/wubiq/wiki/Terms-and-Conditions), unless otherwise defined here.
 
 ## Information Collection and Use
 
