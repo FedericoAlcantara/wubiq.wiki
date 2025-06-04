@@ -2,7 +2,7 @@
 
 *Last updated: June 4, 2025*
 
-Federico Alcantara built the [Wubiq Android](https://github.com/FedericoAlcantara/wubiq) app as an Open Source app. This SERVICE is provided by Federico Alcantara at no cost and is intended for use as is.
+Federico Alcantara built the [Wubiq Android](https://play.google.com/store/apps/details?id=net.sf.wubiq.android) app as an Open Source app. This SERVICE is provided by Federico Alcantara at no cost and is intended for use as is.
 
 This privacy policy informs users about our policies regarding the collection, use, and disclosure of Personal Information when using our Service.
 
