@@ -24,9 +24,9 @@ users=user1:password1,user2:password2,usern:passwordn
 
 Example:
 ```properties
-users=federico:password123,john:NoP451
+users=test:12345,john:nopasswd
 ```
-This configuration allows two users (Federico and John) to access the administrative mode.
+This configuration allows two users (Test and John) to access the administrative mode.
 
 ## Accessing Administrative Mode
 
