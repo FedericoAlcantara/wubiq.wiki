@@ -33,11 +33,11 @@ This configuration allows two users (Test and John) to access the administrative
 1. After adding users, refresh the Wubiq web console
 2. You will see login fields appear:
 
-![](https://sourceforge.net/p/wubiq/wiki/Administrative%3AMode/attachment/wubiq-login.png)
+<img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-assets/wiki/wubiq-login.png" width="800px"/>
 
 3. After successful login, you'll see the administrative interface:
 
-![](https://sourceforge.net/p/wubiq/wiki/Administrative%3AMode/attachment/wubiq-logged.png)
+<img src="https://github.com/FedericoAlcantara/wubiq/blob/master/wubiq-assets/wiki/wubiq-logged.png" width="800px"/>
 
 ## Administrative Features
 
