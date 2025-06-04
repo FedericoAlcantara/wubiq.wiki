@@ -33,7 +33,7 @@ Since version 2.0, you can enable administrative mode for Wubiq's web console. I
 
 Learn how to take advantage of Wubiq's API and use it in your web application. 
 
-  * [What you MUST Know About Printing](https://sourceforge.net/p/wubiq/wiki/Developers%3AJava_Printing_Notes/)
+  * [What you MUST Know About Printing](https://github.com/FedericoAlcantara/wubiq/wiki/What-you-should-know-about-Printing)
   * [Making Your Application Wubiq Aware](https://sourceforge.net/p/wubiq/wiki/Developers%3AMake_your_Web_Apps_Wubiq_aware/)
   * [How to use Wubiq with JasperReports](https://sourceforge.net/p/wubiq/wiki/Developers%3AJasperReports_notes/)
   * [Reporting to Dot Matrix / ESCP/2 Printers](https://sourceforge.net/p/wubiq/wiki/Developers%3ADotMatrix_notes/)
