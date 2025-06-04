@@ -41,7 +41,7 @@ Learn how to take advantage of Wubiq's API and use it in your web application.
 
 ## Privacy Policy
 
-See the details of our [Privacy Policy](https://sourceforge.net/p/wubiq/wiki/Privacy Policy).
+See the details of our [Privacy Policy](https://github.com/FedericoAlcantara/wubiq/wiki/Privacy-Policy).
 
 ## Terms and Conditions
 See the [terms and conditions](https://sourceforge.net/p/wubiq/wiki/Terms and Conditions).
