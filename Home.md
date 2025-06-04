@@ -27,7 +27,7 @@ To do that a client program must be running in the computer that handles the pri
 
 ## Administrative Mode
 
-Since version 2.0, you can enable administrative mode for Wubiq's web console. In this mode you can pause clients and purge print jobs. To enable this mode follow [this](https://sourceforge.net/p/wubiq/wiki/Administrative%3AMode/) instructions.
+Since version 2.0, you can enable administrative mode for Wubiq's web console. In this mode you can pause clients and purge print jobs. To enable this mode follow [this](https://github.com/FedericoAlcantara/wubiq/wiki/Enabling-Administrative-Mode) instructions.
 
 ## Developers
 
